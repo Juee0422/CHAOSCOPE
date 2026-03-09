@@ -1,0 +1,69 @@
+body{
+margin:0;
+background:#0f172a;
+font-family:Inter, sans-serif;
+color:white;
+ height:100%;
+    display:flex;
+    justify-content:center;   /* center horizontally */
+    align-items:center; 
+}
+
+/* TITLE */
+
+.title{
+font-size:48px;
+font-weight:700;
+padding:30px 60px;
+letter-spacing:2px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* DASHBOARD LEFT */
+
+.dashboard{
+max-width:900px;
+padding-left:60px;
+}
+
+/* GAUGE GRID */
+
+.gauges{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-bottom:30px;
+position: center;
+margin-left: 10px;
+font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* CARD STYLE */
+
+.metric-card,
+.alert-panel,
+.crisis-panel,
+.news-feed,
+.map-container{
+background:#111827;
+padding:20px;
+border-radius:10px;
+border:1px solid #1f2937;
+margin-bottom:30px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* NEWS ITEMS */
+
+.news-item{
+margin-bottom:12px;
+}
+
+.news-item a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+.news-item a:hover{
+text-decoration:underline;
+}
